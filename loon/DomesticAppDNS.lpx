@@ -35,6 +35,11 @@ DOMAIN-SUFFIX,toutiao.com,DIRECT
 DOMAIN-SUFFIX,zijieapi.com,DIRECT
 
 [Host]
+# Bootstrap the DoH endpoint with the system resolver.  The DNS payloads
+# remain encrypted to AliDNS; this only avoids resolving the endpoint through
+# the same per-domain DoH mapping (recursive dependency).
+dns.alidns.com=server:system
+
 # XiaoHongShu
 *.xiaohongshu.com=server:https://dns.alidns.com/dns-query
 *.xhscdn.com=server:https://dns.alidns.com/dns-query
@@ -45,6 +50,8 @@ sa.ksrd.xyz=server:https://dns.alidns.com/dns-query
 # Proxy and overseas signaling domains use the global DoH configured in Loon.conf.
 
 # Apple and iCloud
+# Pin the App Store download host to the same CDN address used by Stash.
+iosapps.itunes.apple.com=113.106.96.68
 *.apple.com=server:https://dns.alidns.com/dns-query
 *.icloud.com=server:https://dns.alidns.com/dns-query
 *.mzstatic.com=server:https://dns.alidns.com/dns-query
@@ -204,4 +211,5 @@ m.baike.com=server:https://dns.alidns.com/dns-query
 *.ndcpp.com=server:https://dns.alidns.com/dns-query
 *.ndcppx.com=server:https://dns.alidns.com/dns-query
 *.qishui.com=server:https://dns.alidns.com/dns-query
+*.rtcxyz.com=server:https://dns.alidns.com/dns-query
 *.zijieapi.com=server:https://dns.alidns.com/dns-query
