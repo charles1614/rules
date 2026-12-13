@@ -34,6 +34,18 @@ DOMAIN-SUFFIX,snssdk.com,DIRECT
 DOMAIN-SUFFIX,toutiao.com,DIRECT
 DOMAIN-SUFFIX,zijieapi.com,DIRECT
 
+# DJI
+DOMAIN-SUFFIX,dji.com,DIRECT
+DOMAIN-SUFFIX,dji.ink,DIRECT
+DOMAIN-SUFFIX,dji.net,DIRECT
+DOMAIN-SUFFIX,djicdn.com,DIRECT
+DOMAIN-SUFFIX,djigate.com,DIRECT
+DOMAIN-SUFFIX,djiits.com,DIRECT
+DOMAIN-SUFFIX,djiops.com,DIRECT
+DOMAIN-SUFFIX,djiservice.org,DIRECT
+DOMAIN-SUFFIX,skypixel.com,DIRECT
+DOMAIN-SUFFIX,robomaster.com,DIRECT
+
 [Host]
 # Bootstrap the DoH endpoint with the system resolver.  The DNS payloads
 # remain encrypted to AliDNS; this only avoids resolving the endpoint through
@@ -213,3 +225,19 @@ m.baike.com=server:https://dns.alidns.com/dns-query
 *.qishui.com=server:https://dns.alidns.com/dns-query
 *.rtcxyz.com=server:https://dns.alidns.com/dns-query
 *.zijieapi.com=server:https://dns.alidns.com/dns-query
+
+# DJI
+dji.com=server:https://dns.alidns.com/dns-query
+*.dji.com=server:https://dns.alidns.com/dns-query
+*.dji.ink=server:https://dns.alidns.com/dns-query
+*.dji.net=server:https://dns.alidns.com/dns-query
+*.djicdn.com=server:https://dns.alidns.com/dns-query
+*.djigate.com=server:https://dns.alidns.com/dns-query
+*.djiits.com=server:https://dns.alidns.com/dns-query
+*.djiops.com=server:https://dns.alidns.com/dns-query
+djiservice.org=server:https://dns.alidns.com/dns-query
+*.djiservice.org=server:https://dns.alidns.com/dns-query
+skypixel.com=server:https://dns.alidns.com/dns-query
+*.skypixel.com=server:https://dns.alidns.com/dns-query
+robomaster.com=server:https://dns.alidns.com/dns-query
+*.robomaster.com=server:https://dns.alidns.com/dns-query
