@@ -61,11 +61,12 @@ dns.alidns.com=server:system
 sa.ksrd.xyz=server:https://dns.alidns.com/dns-query
 # Proxy and overseas signaling domains use the global DoH configured in Loon.conf.
 
-# Apple and iCloud
+# Apple and iCloud (direct bulk download/CDN hosts only; keep *.apple.com and *.icloud.com on global DoH for US Apple ID)
 # Pin the App Store download host to the same CDN address used by Stash.
 iosapps.itunes.apple.com=113.106.96.68
-*.apple.com=server:https://dns.alidns.com/dns-query
-*.icloud.com=server:https://dns.alidns.com/dns-query
+osxapps.itunes.apple.com=server:https://dns.alidns.com/dns-query
+appldnld.apple.com=server:https://dns.alidns.com/dns-query
+swcdn.apple.com=server:https://dns.alidns.com/dns-query
 *.mzstatic.com=server:https://dns.alidns.com/dns-query
 *.cdn-apple.com=server:https://dns.alidns.com/dns-query
 *.icloud-content.com=server:https://dns.alidns.com/dns-query
