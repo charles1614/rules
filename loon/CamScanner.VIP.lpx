@@ -1,0 +1,23 @@
+#!name=扫描全能王
+#!author=your98k
+#!homepage=https://github.com/your98k/Rule-Hub
+#!icon=https://raw.githubusercontent.com/lige47/QuanX-icon-rule/main/icon/03CNSoft/CSsaomiaoquannengwang.png
+#!tag=Unlock
+#!date=2026-11-19
+#!version=2.1.0
+
+[Argument]
+enable = switch, true, tag=Unlock, desc=关闭后本覆写完全放行，用来快速回退。
+expiry = input, "2013017600", tag=会员到期时间戳, desc=Unix 秒级时间戳。默认 2013017600 = 2033-10-15，在 int32 安全区内;填更大值会溢出显示成 1970 年代。
+quota = input, "9999999", tag=配额数值, desc=ocr / pdfword / fax / bookmode / points 统一写这个值。
+verbose = switch, false, tag=输出脚本日志, desc=排查是否命中时打开，Stash 脚本日志里能看到每次判定结果。
+
+[Rule]
+AND,((DOMAIN-SUFFIX,intsig.net),(PROTOCOL,QUIC)),REJECT
+DOMAIN-SUFFIX,intsig.net,DIRECT
+
+[Script]
+http-response ^https://api(?:-cs)?\.intsig\.net/purchase/cs/query_property script-path=https://raw.githubusercontent.com/charles1614/rules/main/loon/scripts/camscanner-vip.js, requires-body=true, max-size=1048576, timeout=10, tag=camscanner-vip, argument=[{enable},{expiry},{quota},{verbose}]
+
+[MITM]
+hostname = api.intsig.net, api-cs.intsig.net
