@@ -1,0 +1,34 @@
+# NAME: PaperTracker
+# FORMAT: Loon
+# SOURCE: Converted from clash/PaperTracker.yaml
+
+# arXiv
+DOMAIN-SUFFIX,arxiv.org
+
+# Nightly scheduled access (excluding proxied storage.googleapis.com / github.com)
+DOMAIN-SUFFIX,supabase.co
+DOMAIN-SUFFIX,dblp.org
+DOMAIN-SUFFIX,crossref.org
+DOMAIN-SUFFIX,openalex.org
+DOMAIN-SUFFIX,doi.org
+
+# Conference paper pages and PDFs (excluding raw.githubusercontent.com)
+DOMAIN-SUFFIX,acm.org
+DOMAIN-SUFFIX,springer.com
+DOMAIN-SUFFIX,neurips.cc
+DOMAIN-SUFFIX,nips.cc
+DOMAIN-SUFFIX,aclanthology.org
+DOMAIN-SUFFIX,usenix.org
+DOMAIN-SUFFIX,mlr.press
+DOMAIN-SUFFIX,iclr.cc
+DOMAIN-SUFFIX,thecvf.com
+DOMAIN-SUFFIX,ijcai.org
+DOMAIN-SUFFIX,ndss-symposium.org
+DOMAIN-SUFFIX,vldb.org
+DOMAIN-SUFFIX,jmlr.org
+DOMAIN-SUFFIX,ceur-ws.org
+DOMAIN-SUFFIX,aaai.org
+DOMAIN-SUFFIX,ecva.net
+
+# Occasional access (GROBID mirror)
+DOMAIN,registry.cn-shenzhen.aliyuncs.com
