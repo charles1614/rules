@@ -10,6 +10,7 @@ payload:
   - DOMAIN-SUFFIX,doi.org
 
   # 会议论文页面和 PDF（dblp-pages；不含 raw.githubusercontent.com）
+  - DOMAIN-SUFFIX,acm.org
   - DOMAIN-SUFFIX,springer.com
   - DOMAIN-SUFFIX,neurips.cc
   - DOMAIN-SUFFIX,nips.cc
