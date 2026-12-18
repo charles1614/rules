@@ -2,6 +2,9 @@
 DOMAIN-SUFFIX,muse.ai
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metaaiusercontent.com
+DOMAIN-SUFFIX,ecto1usercontent.com
+DOMAIN-SUFFIX,meta-agents-apps.workers.dev
+DOMAIN,d2wd4rtwmj1kpu.cloudfront.net
 DOMAIN-SUFFIX,meta.com
 # Instagram
 DOMAIN-SUFFIX,instagram.com
@@ -10,6 +13,7 @@ DOMAIN-SUFFIX,cdninstagram.net
 DOMAIN-SUFFIX,ig.me
 # Facebook & Messenger
 DOMAIN-SUFFIX,facebook.com
+DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fbcdn.net
