@@ -46,6 +46,9 @@ DOMAIN-SUFFIX,djiservice.org,DIRECT
 DOMAIN-SUFFIX,skypixel.com,DIRECT
 DOMAIN-SUFFIX,robomaster.com,DIRECT
 
+# CHAGEE
+DOMAIN-SUFFIX,chagee.com,DIRECT
+
 [Host]
 # Bootstrap the DoH endpoint with the system resolver.  The DNS payloads
 # remain encrypted to AliDNS; this only avoids resolving the endpoint through
@@ -242,3 +245,11 @@ skypixel.com=server:https://dns.alidns.com/dns-query
 *.skypixel.com=server:https://dns.alidns.com/dns-query
 robomaster.com=server:https://dns.alidns.com/dns-query
 *.robomaster.com=server:https://dns.alidns.com/dns-query
+
+# CHAGEE
+chagee.com=server:https://dns.alidns.com/dns-query
+*.chagee.com=server:https://dns.alidns.com/dns-query
+
+# Alibaba Lingyang QuickService (DJI live-chat backend)
+quickservice.lydaas.com=server:https://dns.alidns.com/dns-query
+*.quickservice.lydaas.com=server:https://dns.alidns.com/dns-query
