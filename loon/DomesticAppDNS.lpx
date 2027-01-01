@@ -49,6 +49,21 @@ DOMAIN-SUFFIX,robomaster.com,DIRECT
 # CHAGEE
 DOMAIN-SUFFIX,chagee.com,DIRECT
 
+# Additional domestic services observed leaking to overseas proxy via DoH
+DOMAIN-SUFFIX,aliyun.com,DIRECT
+DOMAIN-SUFFIX,alibaba-inc.com,DIRECT
+DOMAIN-SUFFIX,ninebot.com,DIRECT
+DOMAIN-SUFFIX,caiyunapp.com,DIRECT
+DOMAIN-SUFFIX,dingtalk.com,DIRECT
+DOMAIN-SUFFIX,doh.pub,DIRECT
+
+# Block Xunlei Xingyu PCDN background SDK schedulers (repeated 30s timeouts)
+DOMAIN-SUFFIX,qiezibenpao.com,REJECT
+DOMAIN-SUFFIX,tianwenca.com,REJECT
+DOMAIN-SUFFIX,comfylink.com,REJECT
+DOMAIN-SUFFIX,xinqiucc.com,REJECT
+DOMAIN-SUFFIX,kuiniuca.com,REJECT
+
 [Host]
 # Bootstrap the DoH endpoint with the system resolver.  The DNS payloads
 # remain encrypted to AliDNS; this only avoids resolving the endpoint through
@@ -253,3 +268,16 @@ chagee.com=server:https://dns.alidns.com/dns-query
 # Alibaba Lingyang QuickService (DJI live-chat backend)
 quickservice.lydaas.com=server:https://dns.alidns.com/dns-query
 *.quickservice.lydaas.com=server:https://dns.alidns.com/dns-query
+
+# Additional domestic services (AliMail/Aliyun, Ninebot, Caiyun, DingTalk, DNSPod DoH)
+aliyun.com=server:https://dns.alidns.com/dns-query
+*.aliyun.com=server:https://dns.alidns.com/dns-query
+*.alibaba-inc.com=server:https://dns.alidns.com/dns-query
+ninebot.com=server:https://dns.alidns.com/dns-query
+*.ninebot.com=server:https://dns.alidns.com/dns-query
+caiyunapp.com=server:https://dns.alidns.com/dns-query
+*.caiyunapp.com=server:https://dns.alidns.com/dns-query
+dingtalk.com=server:https://dns.alidns.com/dns-query
+*.dingtalk.com=server:https://dns.alidns.com/dns-query
+doh.pub=server:https://dns.alidns.com/dns-query
+*.doh.pub=server:https://dns.alidns.com/dns-query
