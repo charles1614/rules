@@ -70,7 +70,11 @@ DOMAIN-SUFFIX,ttbike.com.cn,DIRECT
 DOMAIN-SUFFIX,51downapp.cn,DIRECT
 DOMAIN-SUFFIX,zztfly.com,DIRECT
 DOMAIN-SUFFIX,rong-edge.com,DIRECT
+DOMAIN-SUFFIX,rongnav.com,DIRECT
 DOMAIN-SUFFIX,easytomessage.com,DIRECT
+DOMAIN-SUFFIX,xiaojukeji.com,DIRECT
+DOMAIN-SUFFIX,apptaxi.net,DIRECT
+DOMAIN-SUFFIX,bitautoimg.com,DIRECT
 
 # Block Xunlei Xingyu PCDN background SDK schedulers (repeated 30s timeouts)
 DOMAIN-SUFFIX,qiezibenpao.com,REJECT
@@ -314,5 +318,11 @@ zztfly.com=server:https://dns.alidns.com/dns-query
 *.zztfly.com=server:https://dns.alidns.com/dns-query
 rong-edge.com=server:https://dns.alidns.com/dns-query
 *.rong-edge.com=server:https://dns.alidns.com/dns-query
+rongnav.com=server:https://dns.alidns.com/dns-query
+*.rongnav.com=server:https://dns.alidns.com/dns-query
 easytomessage.com=server:https://dns.alidns.com/dns-query
 *.easytomessage.com=server:https://dns.alidns.com/dns-query
+xiaojukeji.com=server:https://dns.alidns.com/dns-query
+*.xiaojukeji.com=server:https://dns.alidns.com/dns-query
+*.apptaxi.net=server:https://dns.alidns.com/dns-query
+*.bitautoimg.com=server:https://dns.alidns.com/dns-query
