@@ -56,6 +56,15 @@ DOMAIN-SUFFIX,ninebot.com,DIRECT
 DOMAIN-SUFFIX,caiyunapp.com,DIRECT
 DOMAIN-SUFFIX,dingtalk.com,DIRECT
 DOMAIN-SUFFIX,doh.pub,DIRECT
+DOMAIN-SUFFIX,shenzhentong.com,DIRECT
+DOMAIN-SUFFIX,servicewechat.com,DIRECT
+DOMAIN-SUFFIX,didistatic.com,DIRECT
+DOMAIN-SUFFIX,udache.com,DIRECT
+DOMAIN-SUFFIX,127.net,DIRECT
+DOMAIN-SUFFIX,163.com,DIRECT
+DOMAIN-SUFFIX,dpfile.com,DIRECT
+DOMAIN-SUFFIX,dbankcloud.com,DIRECT
+DOMAIN-SUFFIX,miguvideo.com,DIRECT
 
 # Block Xunlei Xingyu PCDN background SDK schedulers (repeated 30s timeouts)
 DOMAIN-SUFFIX,qiezibenpao.com,REJECT
@@ -269,7 +278,7 @@ chagee.com=server:https://dns.alidns.com/dns-query
 quickservice.lydaas.com=server:https://dns.alidns.com/dns-query
 *.quickservice.lydaas.com=server:https://dns.alidns.com/dns-query
 
-# Additional domestic services (AliMail/Aliyun, Ninebot, Caiyun, DingTalk, DNSPod DoH)
+# Additional domestic services (AliMail/Aliyun, Ninebot, Caiyun, DingTalk, DNSPod DoH, ShenzhenTong, WeChat, DiDi, NetEase, Dianping, Huawei, Migu)
 aliyun.com=server:https://dns.alidns.com/dns-query
 *.aliyun.com=server:https://dns.alidns.com/dns-query
 *.alibaba-inc.com=server:https://dns.alidns.com/dns-query
@@ -281,3 +290,13 @@ dingtalk.com=server:https://dns.alidns.com/dns-query
 *.dingtalk.com=server:https://dns.alidns.com/dns-query
 doh.pub=server:https://dns.alidns.com/dns-query
 *.doh.pub=server:https://dns.alidns.com/dns-query
+shenzhentong.com=server:https://dns.alidns.com/dns-query
+*.shenzhentong.com=server:https://dns.alidns.com/dns-query
+servicewechat.com=server:https://dns.alidns.com/dns-query
+*.servicewechat.com=server:https://dns.alidns.com/dns-query
+*.didistatic.com=server:https://dns.alidns.com/dns-query
+*.udache.com=server:https://dns.alidns.com/dns-query
+*.127.net=server:https://dns.alidns.com/dns-query
+*.dpfile.com=server:https://dns.alidns.com/dns-query
+*.dbankcloud.com=server:https://dns.alidns.com/dns-query
+*.miguvideo.com=server:https://dns.alidns.com/dns-query
