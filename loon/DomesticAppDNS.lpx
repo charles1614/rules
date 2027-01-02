@@ -53,6 +53,7 @@ DOMAIN-SUFFIX,chagee.com,DIRECT
 
 # Additional domestic services observed leaking to overseas proxy via DoH
 DOMAIN-SUFFIX,aliyun.com,DIRECT
+DOMAIN-SUFFIX,alibaba.com,DIRECT
 DOMAIN-SUFFIX,alibaba-inc.com,DIRECT
 DOMAIN-SUFFIX,ninebot.com,DIRECT
 DOMAIN-SUFFIX,ninebot.cn,DIRECT
@@ -80,6 +81,8 @@ DOMAIN-SUFFIX,xiaojukeji.com,DIRECT
 DOMAIN-SUFFIX,apptaxi.net,DIRECT
 DOMAIN-SUFFIX,bitautoimg.com,DIRECT
 DOMAIN-SUFFIX,udream.com,DIRECT
+DOMAIN-SUFFIX,ctrip.com,DIRECT
+DOMAIN-SUFFIX,c-ctrip.com,DIRECT
 DOMAIN-SUFFIX,wxgateway.com,DIRECT
 DOMAIN-SUFFIX,aliapp.org,DIRECT
 
@@ -301,6 +304,8 @@ quickservice.lydaas.com=server:https://dns.alidns.com/dns-query
 # Additional domestic services (AliMail/Aliyun, Ninebot, Caiyun, DingTalk, DNSPod DoH, ShenzhenTong, WeChat, DiDi, NetEase, Dianping, Huawei, Migu)
 aliyun.com=server:https://dns.alidns.com/dns-query
 *.aliyun.com=server:https://dns.alidns.com/dns-query
+alibaba.com=server:https://dns.alidns.com/dns-query
+*.alibaba.com=server:https://dns.alidns.com/dns-query
 *.alibaba-inc.com=server:https://dns.alidns.com/dns-query
 ninebot.com=server:https://dns.alidns.com/dns-query
 *.ninebot.com=server:https://dns.alidns.com/dns-query
@@ -338,5 +343,9 @@ xiaojukeji.com=server:https://dns.alidns.com/dns-query
 *.bitautoimg.com=server:https://dns.alidns.com/dns-query
 udream.com=server:https://dns.alidns.com/dns-query
 *.udream.com=server:https://dns.alidns.com/dns-query
+ctrip.com=server:https://dns.alidns.com/dns-query
+*.ctrip.com=server:https://dns.alidns.com/dns-query
+c-ctrip.com=server:https://dns.alidns.com/dns-query
+*.c-ctrip.com=server:https://dns.alidns.com/dns-query
 *.wxgateway.com=server:https://dns.alidns.com/dns-query
 *.aliapp.org=server:https://dns.alidns.com/dns-query
