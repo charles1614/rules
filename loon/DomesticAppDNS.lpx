@@ -83,6 +83,8 @@ DOMAIN-SUFFIX,bitautoimg.com,DIRECT
 DOMAIN-SUFFIX,udream.com,DIRECT
 DOMAIN-SUFFIX,ctrip.com,DIRECT
 DOMAIN-SUFFIX,c-ctrip.com,DIRECT
+DOMAIN-SUFFIX,wcloudcdn.com,DIRECT
+DOMAIN-SUFFIX,tliveapp.com,DIRECT
 DOMAIN-SUFFIX,wxgateway.com,DIRECT
 DOMAIN-SUFFIX,aliapp.org,DIRECT
 
@@ -347,5 +349,7 @@ ctrip.com=server:https://dns.alidns.com/dns-query
 *.ctrip.com=server:https://dns.alidns.com/dns-query
 c-ctrip.com=server:https://dns.alidns.com/dns-query
 *.c-ctrip.com=server:https://dns.alidns.com/dns-query
+*.wcloudcdn.com=server:https://dns.alidns.com/dns-query
+*.tliveapp.com=server:https://dns.alidns.com/dns-query
 *.wxgateway.com=server:https://dns.alidns.com/dns-query
 *.aliapp.org=server:https://dns.alidns.com/dns-query
