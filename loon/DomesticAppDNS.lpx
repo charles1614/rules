@@ -21,6 +21,8 @@ DOMAIN-SUFFIX,douyinstatic.com,DIRECT
 DOMAIN-SUFFIX,douyinvod.com,DIRECT
 DOMAIN-SUFFIX,ecombdapi.com,DIRECT
 DOMAIN-SUFFIX,ecombdimg.com,DIRECT
+DOMAIN-SUFFIX,ecombdpage.com,DIRECT
+DOMAIN-SUFFIX,dailygn.com,DIRECT
 DOMAIN-SUFFIX,huoshanimg.com,DIRECT
 DOMAIN-SUFFIX,idouyinvod.com,DIRECT
 DOMAIN-SUFFIX,ixigua.com,DIRECT
@@ -53,6 +55,8 @@ DOMAIN-SUFFIX,chagee.com,DIRECT
 DOMAIN-SUFFIX,aliyun.com,DIRECT
 DOMAIN-SUFFIX,alibaba-inc.com,DIRECT
 DOMAIN-SUFFIX,ninebot.com,DIRECT
+DOMAIN-SUFFIX,ninebot.cn,DIRECT
+DOMAIN-SUFFIX,ksyuncs.com,DIRECT
 DOMAIN-SUFFIX,caiyunapp.com,DIRECT
 DOMAIN-SUFFIX,dingtalk.com,DIRECT
 DOMAIN-SUFFIX,doh.pub,DIRECT
@@ -170,6 +174,7 @@ m.baike.com=server:https://dns.alidns.com/dns-query
 *.300hu.com=server:https://dns.alidns.com/dns-query
 *.kuaishouzt.com=server:https://dns.alidns.com/dns-query
 *.ksyun.com=server:https://dns.alidns.com/dns-query
+*.ksyuncs.com=server:https://dns.alidns.com/dns-query
 *.livehwc3.cn=server:https://dns.alidns.com/dns-query
 *.taou.com=server:https://dns.alidns.com/dns-query
 *.maimai.cn=server:https://dns.alidns.com/dns-query
@@ -257,6 +262,8 @@ m.baike.com=server:https://dns.alidns.com/dns-query
 *.bsgslb.cn=server:https://dns.alidns.com/dns-query
 *.ecombdapi.com=server:https://dns.alidns.com/dns-query
 *.ecombdimg.com=server:https://dns.alidns.com/dns-query
+*.ecombdpage.com=server:https://dns.alidns.com/dns-query
+*.dailygn.com=server:https://dns.alidns.com/dns-query
 *.huoshanimg.com=server:https://dns.alidns.com/dns-query
 *.ndcpp.com=server:https://dns.alidns.com/dns-query
 *.ndcppx.com=server:https://dns.alidns.com/dns-query
