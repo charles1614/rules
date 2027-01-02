@@ -79,6 +79,9 @@ DOMAIN-SUFFIX,easytomessage.com,DIRECT
 DOMAIN-SUFFIX,xiaojukeji.com,DIRECT
 DOMAIN-SUFFIX,apptaxi.net,DIRECT
 DOMAIN-SUFFIX,bitautoimg.com,DIRECT
+DOMAIN-SUFFIX,udream.com,DIRECT
+DOMAIN-SUFFIX,wxgateway.com,DIRECT
+DOMAIN-SUFFIX,aliapp.org,DIRECT
 
 # Block Xunlei Xingyu PCDN background SDK schedulers (repeated 30s timeouts)
 DOMAIN-SUFFIX,qiezibenpao.com,REJECT
@@ -333,3 +336,7 @@ xiaojukeji.com=server:https://dns.alidns.com/dns-query
 *.xiaojukeji.com=server:https://dns.alidns.com/dns-query
 *.apptaxi.net=server:https://dns.alidns.com/dns-query
 *.bitautoimg.com=server:https://dns.alidns.com/dns-query
+udream.com=server:https://dns.alidns.com/dns-query
+*.udream.com=server:https://dns.alidns.com/dns-query
+*.wxgateway.com=server:https://dns.alidns.com/dns-query
+*.aliapp.org=server:https://dns.alidns.com/dns-query
